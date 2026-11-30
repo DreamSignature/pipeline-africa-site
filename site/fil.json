@@ -1,16 +1,72 @@
 {
- "date": "2026-11-23",
- "zone": "Burkina Faso et Niger",
- "energie": [
-  {"s": 94, "r": "GO", "t": "Acquisition et installation de panneaux solaires photovoltaïques pour l'électrification de 30 écoles dans les régions de Maradi, Niamey et Zinder", "a": "Projet LIRE (Niger Learning Improvement for Results in Education), financement Banque mondiale, Maradi, Niamey et Zinder", "ty": "Appel d'offres ouvert national (AOON)", "w": "Électrifier 30 écoles au solaire, votre métier : vérifiez l'ouverture aux entreprises étrangères et la garantie."},
-  {"s": 93, "r": "GO", "t": "Conception, fourniture, installation et mise en service d'un système solaire photovoltaïque avec stockage pour les équipements TIC critiques du bureau du HCR à Niamey", "a": "HCR (UNHCR) Niger, Niamey", "ty": "Appel à propositions (RFP)", "w": "Solaire avec stockage clé en main, votre métier : prévoyez une présence à Niamey pour l'installation."},
-  {"s": 90, "r": "GO", "t": "Acquisition et installation d'éclairage public solaire au profit de la commune de Komsilga", "a": "Commune de Komsilga", "ty": "Travaux", "w": "Lampadaires solaires communaux, au cœur de votre métier : vérifiez quantités, spécifications et date limite."},
-  {"s": 90, "r": "GO", "t": "Travaux d'acquisition et d'installation de lampadaires solaires au profit de la commune de Péni", "a": "Commune de Péni", "ty": "Travaux", "w": "Lampadaires solaires pour une commune : votre métier ; demandez le dossier pour la date limite."}
- ],
- "communication": [
-  {"s": 85, "r": "GO", "t": "Confection et installation de la gamme complète de signalétique au profit du CHU-YO", "a": "Centre Hospitalier Universitaire Yalgado Ouédraogo, Ouagadougou", "ty": "Prestation de services", "w": "Signalétique complète d'un CHU, conception, impression et pose : votre métier ; délai court, prévoyez la pose."},
-  {"s": 76, "r": "GO", "t": "Constitution d'une base de données actualisée de fournisseurs et prestataires pour 2026, 2027 et 2028", "a": "Agence Burkinabè de la Cinématographie et de l'Audiovisuel", "ty": "Base de fournisseurs (AMI)", "w": "Être référencé vous ouvre les demandes de cotation 2026-2028 de l'agence en production audiovisuelle."},
-  {"s": 71, "r": "MID", "t": "Burkina Faso Framework Agreement for Hotel Accommodation, Conference Rooms and Catering Services (ITB No. 010-SER-BF-2026)", "a": "IDLO (Organisation internationale de droit du développement), via UNGM, Ouagadougou", "ty": "services", "w": "Accord-cadre salles et événements, proche de votre métier : vérifiez si une agence peut répondre sans être hôtel."},
-  {"s": 68, "r": "MID", "t": "Constitution d'une base de données de prestataires et fournisseurs pour le compte du Fonds d'Appui au Sport et à la Presse Privée", "a": "Fonds d'Appui au Sport et à la Presse Privée", "ty": "Base de fournisseurs (AMI)", "w": "Un référencement auprès d'un fonds proche des médias, utile pour votre métier de communication."}
- ]
+  "date": "2026-11-30",
+  "zone": "Burkina Faso",
+  "energie": [
+    {
+      "s": 90,
+      "r": "GO",
+      "t": "Acquisition et installation d'éclairage public solaire au profit de la commune de Komsilga",
+      "a": "Commune de Komsilga",
+      "ty": "Travaux",
+      "w": "Éclairage public solaire communal, au cœur de votre métier : vérifiez quantités, spécifications et date limite."
+    },
+    {
+      "s": 90,
+      "r": "GO",
+      "t": "Travaux d'acquisition et d'installation de lampadaires solaires au profit de la commune de Péni",
+      "a": "Commune de Péni",
+      "ty": "Travaux",
+      "w": "Lampadaires solaires pour une commune, en plein dans votre métier : vérifiez quantités et date limite."
+    },
+    {
+      "s": 90,
+      "r": "GO",
+      "t": "Acquisition et installation de 75 lampadaires solaires à Falagountou Centre",
+      "a": "Commune de Falagountou (province du Séno)",
+      "ty": "Travaux",
+      "w": "75 lampadaires solaires, cœur de votre métier : vérifiez l'accès au site (Sahel) et la date limite."
+    },
+    {
+      "s": 88,
+      "r": "GO",
+      "t": "Diverses acquisitions et installations au profit de la commune de Dori (lots 1 et 2)",
+      "a": "Commune de Dori (Région du Sahel)",
+      "ty": "Fourniture et installation",
+      "w": "Petit marché solaire local accessible à votre métier : obtenez le dossier et la date limite auprès de la PRM."
+    }
+  ],
+  "communication": [
+    {
+      "s": 89,
+      "r": "GO",
+      "t": "Recrutement d'une agence de communication pour le changement social et de comportement (CCSC) en nutrition, santé, développement de la petite enfance et RAMU, et pour la médiatisation des activités du projet",
+      "a": "Ministère de la Santé, Unité de gestion du PRPRSS (financement Banque mondiale, IDA crédit n° 7695-BF), Ouagadougou",
+      "ty": "Avis à manifestation d'intérêt (services de consultants, SQC)",
+      "w": "Campagnes, médias et achat d'espace : votre métier. Vérifiez l'expérience minimale exigée (7 ans)."
+    },
+    {
+      "s": 85,
+      "r": "GO",
+      "t": "Confection et installation de la gamme complète de signalétique au profit du CHU-YO",
+      "a": "Centre Hospitalier Universitaire Yalgado Ouédraogo, Ouagadougou",
+      "ty": "Prestation de services",
+      "w": "Signalétique complète d'un CHU : conception, impression et pose. Délai de 30 jours, prévoyez l'équipe de pose."
+    },
+    {
+      "s": 76,
+      "r": "GO",
+      "t": "Constitution d'une base de données actualisée de fournisseurs et prestataires pour 2026, 2027 et 2028",
+      "a": "Agence Burkinabè de la Cinématographie et de l'Audiovisuel",
+      "ty": "Base de fournisseurs (AMI)",
+      "w": "Être référencé ouvre l'accès aux demandes de cotation 2026-2028 en production audiovisuelle."
+    },
+    {
+      "s": 71,
+      "r": "MID",
+      "t": "Burkina Faso Framework Agreement for Hotel Accommodation, Conference Rooms and Catering Services (ITB No. 010-SER-BF-2026)",
+      "a": "IDLO (Organisation internationale de droit du développement), via UNGM, Ouagadougou",
+      "ty": "services",
+      "w": "Accord-cadre salles et services d'événements : vérifiez si une agence peut répondre ou si un hôtel est exigé."
+    }
+  ]
 }
