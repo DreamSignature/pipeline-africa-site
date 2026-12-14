@@ -1,30 +1,14 @@
 {
-  "date": "2026-11-30",
-  "zone": "Burkina Faso",
+  "date": "2026-12-14",
+  "zone": "Burkina Faso et Côte d'Ivoire",
   "energie": [
     {
-      "s": 90,
+      "s": 88,
       "r": "GO",
-      "t": "Acquisition et installation d'éclairage public solaire au profit de la commune de Komsilga",
-      "a": "Commune de Komsilga",
-      "ty": "Travaux",
-      "w": "Éclairage public solaire communal, au cœur de votre métier : vérifiez quantités, spécifications et date limite."
-    },
-    {
-      "s": 90,
-      "r": "GO",
-      "t": "Travaux d'acquisition et d'installation de lampadaires solaires au profit de la commune de Péni",
-      "a": "Commune de Péni",
-      "ty": "Travaux",
-      "w": "Lampadaires solaires pour une commune, en plein dans votre métier : vérifiez quantités et date limite."
-    },
-    {
-      "s": 90,
-      "r": "GO",
-      "t": "Acquisition et installation de 75 lampadaires solaires à Falagountou Centre",
-      "a": "Commune de Falagountou (province du Séno)",
-      "ty": "Travaux",
-      "w": "75 lampadaires solaires, cœur de votre métier : vérifiez l'accès au site (Sahel) et la date limite."
+      "t": "Acquisition et installation de kits solaires au profit des gagnants de la tombola de la LONAB",
+      "a": "Agence Faso Vêenem",
+      "ty": "Fournitures et installation",
+      "w": "Fourniture et pose de kits solaires pour l'agence nationale du secteur : au cœur de votre métier."
     },
     {
       "s": 88,
@@ -33,17 +17,25 @@
       "a": "Commune de Dori (Région du Sahel)",
       "ty": "Fourniture et installation",
       "w": "Petit marché solaire local accessible à votre métier : obtenez le dossier et la date limite auprès de la PRM."
+    },
+    {
+      "s": 86,
+      "r": "GO",
+      "t": "Travaux d'acquisition et d'installation de 20 lampadaires solaires sur la RN 13 dans la ville de Léo",
+      "a": "Commune de Léo",
+      "ty": "Travaux",
+      "w": "20 lampadaires solaires pour une commune, en plein dans votre métier : obtenez le dossier auprès de la PRM."
+    },
+    {
+      "s": 86,
+      "r": "GO",
+      "t": "Travaux d'électrification rurale : entretien et maintenance de 10 mini-réseaux isolés (lot 1) et réhabilitation d'infrastructures électriques endommagées (lot 2)",
+      "a": "Agence Faso Vêenem",
+      "ty": "Travaux",
+      "w": "Maintenance de mini-réseaux et réhabilitation d'ouvrages : un revenu récurrent sur votre métier."
     }
   ],
   "communication": [
-    {
-      "s": 89,
-      "r": "GO",
-      "t": "Recrutement d'une agence de communication pour le changement social et de comportement (CCSC) en nutrition, santé, développement de la petite enfance et RAMU, et pour la médiatisation des activités du projet",
-      "a": "Ministère de la Santé, Unité de gestion du PRPRSS (financement Banque mondiale, IDA crédit n° 7695-BF), Ouagadougou",
-      "ty": "Avis à manifestation d'intérêt (services de consultants, SQC)",
-      "w": "Campagnes, médias et achat d'espace : votre métier. Vérifiez l'expérience minimale exigée (7 ans)."
-    },
     {
       "s": 85,
       "r": "GO",
@@ -55,18 +47,26 @@
     {
       "s": 76,
       "r": "GO",
+      "t": "Sélection d'une agence événementielle pour l'appui à l'organisation de l'événement EIF du MCA-Côte d'Ivoire Régional",
+      "a": "MCA-Côte d'Ivoire Régional (financement Millennium Challenge Corporation), Abidjan",
+      "ty": "Demande de cotation",
+      "w": "Événementiel et communication, votre métier : clôture le 23/12, vérifiez le mode de dépôt et la présence exigée."
+    },
+    {
+      "s": 76,
+      "r": "GO",
       "t": "Constitution d'une base de données actualisée de fournisseurs et prestataires pour 2026, 2027 et 2028",
       "a": "Agence Burkinabè de la Cinématographie et de l'Audiovisuel",
       "ty": "Base de fournisseurs (AMI)",
       "w": "Être référencé ouvre l'accès aux demandes de cotation 2026-2028 en production audiovisuelle."
     },
     {
-      "s": 71,
+      "s": 68,
       "r": "MID",
-      "t": "Burkina Faso Framework Agreement for Hotel Accommodation, Conference Rooms and Catering Services (ITB No. 010-SER-BF-2026)",
-      "a": "IDLO (Organisation internationale de droit du développement), via UNGM, Ouagadougou",
-      "ty": "services",
-      "w": "Accord-cadre salles et services d'événements : vérifiez si une agence peut répondre ou si un hôtel est exigé."
+      "t": "Constitution d'une base de données de prestataires et fournisseurs pour le compte du Fonds d'Appui au Sport et à la Presse Privée",
+      "a": "Fonds d'Appui au Sport et à la Presse Privée",
+      "ty": "Base de fournisseurs (AMI)",
+      "w": "Être référencé auprès de ce fonds vous rapproche directement du secteur des médias."
     }
   ]
 }
